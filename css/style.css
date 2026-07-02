@@ -1,0 +1,383 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Segoe UI", Arial, sans-serif;
+  background-color: #fdf6f0;
+  color: #1a1a1a;
+  line-height: 1.5;
+}
+
+header {
+  background-color: #c0392b;
+  padding: 16px 24px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+header h1 {
+  color: white;
+  font-size: 22px;
+}
+
+header p {
+  color: rgba(255, 255, 255, 0.85);
+  font-size: 14px;
+}
+
+main {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 32px 20px;
+}
+
+.grid-produtos {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  gap: 20px;
+  margin-bottom: 40px;
+}
+
+.card-produto {
+  background-color: #ffffff;
+  border: 1px solid #e0e0e0;
+  border-radius: 10px;
+  padding: 16px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+}
+
+.card-produto h3 {
+  font-size: 16px;
+  margin-bottom: 6px;
+  color: #1a1a1a;
+}
+
+.card-produto p {
+  font-size: 13px;
+  color: #666;
+  margin-bottom: 10px;
+}
+
+.card-produto .preco {
+  font-size: 18px;
+  font-weight: 700;
+  color: #c0392b;
+  margin-bottom: 12px;
+}
+
+.card-produto button {
+  width: 100%;
+  background-color: #c0392b;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  padding: 10px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.card-produto button:hover {
+  background-color: #a93226;
+}
+
+.card-produto button:disabled {
+  background-color: #ccc;
+  cursor: not-allowed;
+}
+
+.secao-titulo {
+  font-size: 20px;
+  font-weight: 700;
+  margin-bottom: 16px;
+  color: #1a1a1a;
+  border-bottom: 2px solid #c0392b;
+  padding-bottom: 8px;
+}
+
+.carrinho-vazio {
+  color: #999;
+  font-size: 14px;
+  margin-bottom: 16px;
+}
+
+.item-carrinho {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 0;
+  border-bottom: 1px solid #f0f0f0;
+  font-size: 14px;
+}
+
+.item-carrinho .controles {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.item-carrinho .controles button {
+  background-color: #f0f0f0;
+  border: none;
+  border-radius: 4px;
+  width: 28px;
+  height: 28px;
+  cursor: pointer;
+  font-size: 16px;
+  font-weight: bold;
+}
+
+.total-carrinho {
+  font-size: 18px;
+  font-weight: 700;
+  color: #c0392b;
+  text-align: right;
+  margin: 16px 0;
+}
+
+.formulario-encomenda {
+  background-color: #ffffff;
+  border: 1px solid #e0e0e0;
+  border-radius: 10px;
+  padding: 24px;
+  margin-top: 24px;
+}
+
+.coleta-dados {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin-bottom: 16px;
+}
+
+.coleta-dados label {
+  font-size: 14px;
+  font-weight: 600;
+  color: #333;
+}
+
+.coleta-dados input,
+.coleta-dados textarea,
+.coleta-dados select {
+  font-size: 15px;
+  padding: 10px 12px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-family: inherit;
+}
+
+.coleta-dados input:focus,
+.coleta-dados textarea:focus {
+  border-color: #c0392b;
+  outline: none;
+}
+
+.btn-primario {
+  background-color: #c0392b;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  padding: 12px 24px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s;
+  width: 100%;
+}
+
+.btn-primario:hover {
+  background-color: #a93226;
+}
+
+.btn-secundario {
+  background-color: transparent;
+  color: #c0392b;
+  border: 1px dashed #c0392b;
+  border-radius: 6px;
+  padding: 8px 16px;
+  font-size: 14px;
+  cursor: pointer;
+  margin-top: 8px;
+}
+
+.btn-logout {
+  background-color: transparent;
+  border: 1px solid rgba(255, 255, 255, 0.6);
+  color: white;
+  border-radius: 6px;
+  padding: 6px 14px;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.btn-logout:hover {
+  background-color: rgba(255, 255, 255, 0.15);
+}
+
+.container-login {
+  max-width: 400px;
+  margin: 80px auto;
+  background-color: #ffffff;
+  border: 1px solid #e0e0e0;
+  border-radius: 12px;
+  padding: 40px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.container-login h2 {
+  font-size: 22px;
+  margin-bottom: 24px;
+  text-align: center;
+  color: #c0392b;
+}
+
+.abas {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 24px;
+}
+
+.aba {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 6px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  background-color: #f0f0f0;
+  color: #555;
+}
+
+.aba.ativa {
+  background-color: #c0392b;
+  color: white;
+}
+
+.filtro-status {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 16px;
+}
+
+.filtro-status select {
+  padding: 6px 10px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 14px;
+}
+
+.card-pedido {
+  background-color: #ffffff;
+  border: 1px solid #e0e0e0;
+  border-radius: 8px;
+  padding: 16px;
+  margin-bottom: 12px;
+}
+
+.card-pedido .cabecalho {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 8px;
+}
+
+.card-pedido .cliente {
+  font-weight: 700;
+  font-size: 15px;
+}
+
+.card-pedido .data {
+  font-size: 13px;
+  color: #666;
+}
+
+.card-pedido .itens {
+  font-size: 13px;
+  color: #444;
+  margin-bottom: 8px;
+}
+
+.card-pedido .rodape {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.card-pedido .total {
+  font-weight: 700;
+  color: #c0392b;
+}
+
+.status {
+  display: inline-block;
+  padding: 3px 10px;
+  border-radius: 12px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.status-pendente {
+  background-color: #fff3cd;
+  color: #856404;
+}
+.status-entregue {
+  background-color: #d4edda;
+  color: #155724;
+}
+.status-cancelado {
+  background-color: #f8d7da;
+  color: #721c24;
+}
+
+.mensagem-erro {
+  color: #c0392b;
+  font-size: 14px;
+  min-height: 18px;
+  margin-bottom: 8px;
+}
+
+.mensagem-sucesso {
+  background-color: #d4edda;
+  color: #155724;
+  border-radius: 6px;
+  padding: 12px 16px;
+  font-size: 14px;
+  margin-bottom: 16px;
+}
+
+.linha-item {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  margin-bottom: 8px;
+}
+
+.linha-item select {
+  flex: 2;
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+.linha-item input {
+  flex: 1;
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+
+.btn-remover {
+  background-color: #c0392b;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  width: 32px;
+  height: 32px;
+  cursor: pointer;
+  font-size: 16px;
+}

@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="css/style.css" />
+    <title>OrderEasy — Admin</title>
+  </head>
+  <body>
+    <header>
+      <h1>OrderEasy</h1>
+    </header>
+
+    <main>
+      <div class="container-login">
+        <h2>Acesso Admin</h2>
+
+        <div class="coleta-dados">
+          <label for="email">E-mail</label>
+          <input
+            type="email"
+            id="email"
+            placeholder="admin@email.com"
+            required
+          />
+        </div>
+
+        <div class="coleta-dados">
+          <label for="senha">Senha</label>
+          <input type="password" id="senha" placeholder="********" required />
+        </div>
+
+        <span id="erro-login" class="mensagem-erro"></span>
+
+        <button class="btn-primario" id="btn-login" style="margin-top: 8px">
+          Entrar
+        </button>
+      </div>
+    </main>
+
+    <script src="js/login.js"></script>
+  </body>
+</html>
